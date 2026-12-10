@@ -1,0 +1,8 @@
+﻿__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+predictions_history.db
+make_nb.py
+make_pdf.py
+.vs/
+.vs/
