@@ -1,23 +1,17 @@
-﻿# Projekt A: Klasyfikacja jakości wina (Wine Quality Classification)
+﻿# Klasyfikacja wina — Projekt A
 
-Aplikacja konsolowa w języku Python służąca do klasyfikacji próbek wina na podstawie 13 cech fizykochemicznych oraz zapisywania historii predykcji w lokalnej bazie danych SQLite.
+Prosta aplikacja konsolowa w Pythonie do określania klasy wina na podstawie 13 cech chemicznych oraz zapisywania historii predykcji w bazie SQLite.
 
-## Struktura projektu
-- data/wine.csv - zbiór danych wejściowych (178 rekordów, 13 cech numerycznych, kolumny target oraz target_name)
-- notebooks/analiza_i_model.ipynb - notatnik z eksploracyjną analizą danych (EDA), wykresami oraz porównaniem modeli
-- models/wine_model.joblib - zapisany model klasyfikacyjny (RandomForestClassifier)
-- database.py - obsługa bazy SQLite (init_db, save_prediction, get_history)
-- train_models.py - skrypt trenujący i porównujący 3 modele (LogisticRegression, KNN, RandomForest)
-- app.py - aplikacja konsolowa (CLI) z walidacją danych wejściowych, predykcją oraz podglądem historii
-- requirements.txt - lista wymaganych bibliotek Pythona
-- README.md - dokumentacja projektu i instrukcja uruchomienia
-- raport.pdf - raport końcowy z podsumowaniem analizy, wyników modeli i działania aplikacji
+## Zawartość projektu
+- `app.py` — główna aplikacja konsolowa (walidacja danych, predykcja, przegląd historii)
+- `train_models.py` — trenowanie i porównanie modeli klasyfikacji
+- `database.py` — zapis i odczyt historii predykcji w SQLite
+- `data/wine.csv` — dane wejściowe (178 próbek, 13 cech, kolumny `target` i `target_name`)
+- `models/wine_model.joblib` — zapisany model końcowy (`RandomForestClassifier`)
+- `notebooks/analiza_i_model.ipynb` — analiza danych, wykresy i porównanie modeli
+- `raport.pdf` — raport podsumowujący projekt
+- `requirements.txt` — wymagane biblioteki
 
-## Instalacja bibliotek
+## Instalacja
+```powershell
 py -m pip install -r requirements.txt
-
-## Trenowanie modeli
-py train_models.py
-
-## Uruchomienie aplikacji
-py app.py
